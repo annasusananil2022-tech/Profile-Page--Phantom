@@ -1,0 +1,55 @@
+html { scroll-behavior: smooth;}
+body {text-align: center;
+    background-image: url('C:/Users/Anna Susan/Downloads/Profile Page- Phantom/blue wallpaper.jpg');} 
+.title p{font-family:brush script mt;
+    color: rgb(0, 0, 108);
+    font-size: 80px;
+    margin-bottom: 1%;}
+h2 {margin-top: 5px;
+    font-family: Times New Roman;
+    color:rgb(24, 0, 182)}
+img {height: 300px;
+    border-radius: 10%;
+    border: 10px double rgb(7, 0, 150);
+    text-align: left;}
+
+.me1 {display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto; }
+
+.textcontent1 {text-align: left;
+    box-align: center;
+    padding: 20px;
+    background-color: rgba(0, 57, 138, 0.851);
+    font-family: Times New Roman;
+    border-radius: 10%;
+    border: 5px solid rgb(12, 0, 93);
+    color: rgb(230, 241, 255);
+    font-size: 100%;
+
+    width: 40%;
+    max-width: 450px;
+    min-width: 250px;
+    height: 300px;
+    max-height: 300px;}
+
+.images1 {display: flex;
+    flex-shrink: 0;
+    flex-direction: column;
+    width: 120px;
+    gap: 10px;}
+
+.images1 img {height: 120px;
+    width: 100%;
+    max-width: 420px;
+    object-fit: cover;
+    border: 5px double rgb(10, 0, 199);}
+.button {display: inline-block;
+    width: 200px;
+    height: 60px;
+    margin-block-start: 30px;
+    margin-block-end: 50px;}
