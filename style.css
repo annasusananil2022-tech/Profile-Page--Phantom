@@ -25,7 +25,7 @@ h2 {margin-top: 5px;
     font-family: Times New Roman;
     color:rgb(24, 0, 182);
      -webkit-text-stroke: 1px rgb(1, 1, 81);}
-img:not(.top-decoration1, .top-decoration2) {height: 300px;
+img:not(.top-decoration1, .top-decoration2, .grass) {height: 300px;
     border-radius: 10%;
     border: 10px double rgb(7, 0, 150);
     text-align: left;}
@@ -36,7 +36,8 @@ img:not(.top-decoration1, .top-decoration2) {height: 300px;
     gap: 30px;
     width: 90%;
     max-width: 1200px;
-    margin: 20px auto; }
+    margin: 20px auto;
+    flex-direction: row; }
 
 .textcontent1 {text-align: left;
     box-align: center;
@@ -61,6 +62,10 @@ img:not(.top-decoration1, .top-decoration2) {height: 300px;
     flex-direction: column;
     width: 120px;
     gap: 10px;}
+
+@media (max-width: 600px) {.me1{flex-direction: column;}
+.images1{flex-direction: row;
+         justify-content: center;}}
 
 .images1 img {height: 120px;
     width: 100%;
@@ -163,7 +168,7 @@ gap: 40px;}
     margin-bottom: 3px;
     text-decoration: underline;}
 
-.books p {font-family:'Monotype Corsiva';
+.books > p {font-family:'Monotype Corsiva';
     color: white;
     font-size: 30px;
     -webkit-text-stroke: 1.5px rgb(108, 0, 54);
@@ -243,3 +248,23 @@ gap: 40px;}
 
 .current-book-card:hover {transform: translateY(-7px) ;
   box-shadow: 8px 10px 8px rgba(0, 0, 0, 0.2);}
+
+.end p {font-family: Brush Script MT;
+   font-size: 25px;
+   margin-bottom: 0px;}
+
+.end h5 {font-family: Brush Script MT;
+    font-size: 25px;
+    margin-top: 5px;}
+
+.end p, .end h5 {color: rgb(0, 0, 84);}
+
+.grass {display: flex;
+overflow: hidden;
+gap: 0px;}
+
+.grass img {flex-shrink: 0;
+width: auto;
+height: 100px;
+border: none;
+border-radius: 0%;}
